@@ -6,3 +6,4 @@ Witamy w oficjalnym profilu organizacji **AlfaTeam67**. Jesteśmy zespołem skup
 Poniżej znajdziesz nasze główne repozytoria:
 * **[ZZPJ](https://github.com/AlfaTeam67/ZZPJ)** – Nasz główny projekt w Javie.
 * **[HRK](https://github.com/AlfaTeam67/HRK)** – System zarządzania zasobami.
+
